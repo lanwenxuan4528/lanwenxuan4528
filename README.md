@@ -1,16 +1,65 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**lanwenxuan4528/lanwenxuan4528** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 蓝雯萱 | 产品作品集
 
-Here are some ideas to get you started:
+**AI 应用 · 音乐与音视频 · 用户产品**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+四川大学 物理学本科 ｜ 中国传媒大学 人工智能（视听技术）硕士（2028 届）
+
+求职方向：产品经理 / AI 产品经理 / 产品运营
+
+</div>
+
+---
+
+## 01 / 产品项目
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/lanwenxuan4528/VideoFinder"><img src="https://raw.githubusercontent.com/lanwenxuan4528/VideoFinder/main/portfolio/screenshot.png" alt="VideoFinder 实际产品界面" width="100%"></a>
+<h3>VideoFinder | AI 多模态视频检索</h3>
+<p><strong>AI 应用 · 创作工具 · Windows 软件</strong></p>
+<p>通过画面描述、字幕、台词和歌词检索本地视频素材，快速定位目标片段。</p>
+<p>独立完成需求与竞品分析、功能设计、多模态模型接入、三轮迭代及软件封装。</p>
+<p><a href="https://github.com/lanwenxuan4528/VideoFinder/blob/main/portfolio/VideoFinder产品案例.pdf"><strong>产品案例 PDF</strong></a> · <a href="https://github.com/lanwenxuan4528/VideoFinder/blob/main/portfolio/产品需求文档.docx">PRD</a> · <a href="https://github.com/lanwenxuan4528/VideoFinder/releases/tag/v0.1.0">软件试用</a></p>
+<p><a href="https://github.com/lanwenxuan4528/VideoFinder">完整项目资料 →</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://lanwenxuan4528.github.io/UnLive/"><img src="https://raw.githubusercontent.com/lanwenxuan4528/UnLive/main/unlive-scenes.webp" alt="UnLive 实际场景界面" width="100%"></a>
+<h3>UnLive | 听见未曾唱响的现场</h3>
+<p><strong>用户产品 · 音乐体验 · Web 应用</strong></p>
+<p>让音乐爱好者切换演唱会与 Livehouse 场景、调整听位，体验不同的现场听感。</p>
+<p>完成需求调研、竞品分析、PRD、交互设计及开发，并开展 9 人用户测评。</p>
+<p><a href="https://lanwenxuan4528.github.io/UnLive/"><strong>在线体验</strong></a> · <a href="https://github.com/lanwenxuan4528/UnLive/blob/main/unlive_case_.pdf">产品案例 PDF</a> · <a href="https://lanwenxuan4528.github.io/UnLive/unlive_demo.mp4">演示视频</a></p>
+<p><a href="https://github.com/lanwenxuan4528/UnLive">完整项目资料 →</a></p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3>LightColor | 智能舞台灯光编排</h3>
+<p><strong>ToB 工具 · AI 视听 · 课程项目</strong></p>
+<p>基于音乐结构、情绪和鼓点生成灯光草案，支持预览、微调与导出时间表。</p>
+<p>结合真实演出参考进行规则调试与功能测试，形成可运行的离线原型。</p>
+<p><a href="https://lanwenxuan4528.github.io/lightcolor/"><strong>在线示例演示</strong></a> · <a href="https://github.com/lanwenxuan4528/lightcolor/blob/main/docs/lightcolor-product-case.pdf">产品案例 PDF</a> · <a href="https://github.com/lanwenxuan4528/LightColor/releases/tag/v1.0.0">离线版</a></p>
+<p><a href="https://github.com/lanwenxuan4528/lightcolor">完整项目资料 →</a></p>
+</td>
+<td valign="top">
+<h3>个人账号运营 | 音乐娱乐</h3>
+<p><strong>内容生态 · 用户观察 · 小红书</strong></p>
+<p><strong>11.3 万</strong> 累计获赞与收藏 ｜ <strong>904</strong> 粉丝（截图时点）</p>
+<p>围绕音乐娱乐兴趣内容进行选题、素材整理、剪辑发布与互动数据观察。</p>
+<p><a href="https://github.com/lanwenxuan4528/Personal-account-display"><strong>运营数据与代表作品 →</strong></a> · <a href="https://xhslink.com/o/2IeSV4xaY8S">账号主页</a></p>
+<a href="https://github.com/lanwenxuan4528/Personal-account-display"><img src="https://raw.githubusercontent.com/lanwenxuan4528/Personal-account-display/main/images/phone-account-data.webp" alt="真实账号数据截图" width="160"></a>
+</td>
+</tr>
+</table>
+
+## 02 / 能力概览
+
+| 产品设计 | AI 应用 | 数据与用户理解 |
+| :--- | :--- | :--- |
+| 需求分析、竞品分析、PRD、Figma、原型与迭代 | 多模态检索、OCR、ASR、Prompt、AI 辅助开发 | SQL 基础、Python 基础、用户测评、内容平台数据观察 |
+
+> 试用说明：VideoFinder 画面检索需自行配置百炼 Key；LightColor 在线版使用预计算示例，新歌曲分析需本地离线版。
+
