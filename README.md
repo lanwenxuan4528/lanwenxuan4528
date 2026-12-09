@@ -35,27 +35,31 @@
 <p><a href="https://github.com/lanwenxuan4528/UnLive">完整项目资料 →</a></p>
 </td>
 </tr>
-<tr>
-<td valign="top">
-<h3>LightColor | 智能舞台灯光编排</h3>
-<p><strong>ToB 工具 · AI 视听 · 课程项目</strong></p>
-<p>基于音乐结构、情绪和鼓点生成灯光草案，支持预览、微调与导出时间表。</p>
-<p>结合真实演出参考进行规则调试与功能测试，形成可运行的离线原型。</p>
-<p><a href="https://lanwenxuan4528.github.io/lightcolor/"><strong>在线示例演示</strong></a> · <a href="https://github.com/lanwenxuan4528/lightcolor/blob/main/docs/lightcolor-product-case.pdf">产品案例 PDF</a> · <a href="https://github.com/lanwenxuan4528/LightColor/releases/tag/v1.0.0">离线版</a></p>
-<p><a href="https://github.com/lanwenxuan4528/lightcolor">完整项目资料 →</a></p>
-</td>
-<td valign="top">
-<h3>个人账号运营 | 音乐娱乐</h3>
-<p><strong>内容生态 · 用户观察 · 小红书</strong></p>
-<p><strong>11.3 万</strong> 累计获赞与收藏 ｜ <strong>904</strong> 粉丝（截图时点）</p>
-<p>围绕音乐娱乐兴趣内容进行选题、素材整理、剪辑发布与互动数据观察。</p>
-<p><a href="https://github.com/lanwenxuan4528/Personal-account-display"><strong>运营数据与代表作品 →</strong></a> · <a href="https://xhslink.com/o/2IeSV4xaY8S">账号主页</a></p>
-<a href="https://github.com/lanwenxuan4528/Personal-account-display"><img src="https://raw.githubusercontent.com/lanwenxuan4528/Personal-account-display/main/images/phone-account-data.webp" alt="真实账号数据截图" width="160"></a>
-</td>
-</tr>
 </table>
 
-## 02 / 能力概览
+## 02 / LightColor | 智能舞台灯光编排
+
+<img src="https://raw.githubusercontent.com/lanwenxuan4528/lightcolor/main/docs/lightcolor-showcase.webp" alt="LightColor 音乐分段与舞台灯光预测界面" width="100%">
+
+**ToB 工具 · AI 视听 · 课程项目**
+
+面向舞台灯光编排场景，基于音乐结构、情绪和鼓点生成灯光草案，支持舞台预览、颜色参数微调、音乐时间轴查看与灯光时间表导出。项目形成可运行的本地离线原型，并提供网页示例供体验。
+
+<p><a href="https://lanwenxuan4528.github.io/lightcolor/"><strong>在线示例演示</strong></a> · <a href="https://github.com/lanwenxuan4528/lightcolor/blob/main/docs/lightcolor-product-case.pdf">产品案例 PDF</a> · <a href="https://github.com/lanwenxuan4528/LightColor/releases/tag/v1.0.0">Windows 离线版</a> · <a href="https://github.com/lanwenxuan4528/lightcolor">完整项目资料 →</a></p>
+
+## 03 / 个人账号运营 | 音乐娱乐
+
+**内容生态 · 用户观察 · 小红书**
+
+**11.3 万** 累计获赞与收藏 ｜ **904** 粉丝（截图时点）
+
+围绕音乐娱乐兴趣内容进行选题、素材整理、剪辑发布与互动数据观察。
+
+<a href="https://github.com/lanwenxuan4528/Personal-account-display"><img src="https://raw.githubusercontent.com/lanwenxuan4528/Personal-account-display/main/images/phone-account-data.webp" alt="真实账号数据截图" width="220"></a>
+
+<a href="https://github.com/lanwenxuan4528/Personal-account-display"><strong>运营数据与代表作品 →</strong></a> · <a href="https://xhslink.com/o/2IeSV4xaY8S">账号主页</a>
+
+## 04 / 能力概览
 
 | 产品设计 | AI 应用 | 数据与用户理解 |
 | :--- | :--- | :--- |
