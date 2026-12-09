@@ -22,7 +22,7 @@
 <p><strong>AI 应用 · 创作工具 · Windows 软件</strong></p>
 <p>通过画面描述、字幕、台词和歌词检索本地视频素材，快速定位目标片段。</p>
 <p>独立完成需求与竞品分析、功能设计、多模态模型接入、三轮迭代及软件封装。</p>
-<p><a href="https://github.com/lanwenxuan4528/VideoFinder/blob/main/portfolio/VideoFinder产品案例.pdf"><strong>产品案例 PDF</strong></a> · <a href="https://github.com/lanwenxuan4528/VideoFinder/blob/main/portfolio/产品需求文档.docx">PRD</a> · <a href="https://github.com/lanwenxuan4528/VideoFinder/releases/tag/v0.1.0">软件试用</a></p>
+<p><a href="https://github.com/lanwenxuan4528/VideoFinder/blob/main/portfolio/VideoFinder产品案例.pdf"><strong>产品案例 PDF</strong></a> · <a href="https://github.com/lanwenxuan4528/VideoFinder/blob/main/portfolio/产品需求文档.pdf">产品需求文档 PDF</a> · <a href="https://github.com/lanwenxuan4528/VideoFinder/releases/tag/v0.1.0">软件试用</a></p>
 <p><a href="https://github.com/lanwenxuan4528/VideoFinder">完整项目资料 →</a></p>
 </td>
 <td width="50%" valign="top">
