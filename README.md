@@ -50,7 +50,7 @@
 <p><a href="https://github.com/lanwenxuan4528/lightcolor">完整项目资料 →</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/lanwenxuan4528/Personal-account-display"><img src="https://raw.githubusercontent.com/lanwenxuan4528/Personal-account-display/main/images/account-profile-clean.webp" alt="小红书账号主页与运营数据截图" width="100%"></a>
+<a href="https://github.com/lanwenxuan4528/Personal-account-display"><img src="https://raw.githubusercontent.com/lanwenxuan4528/Personal-account-display/main/images/account-profile.png" alt="小红书账号主页与运营数据截图" width="100%"></a>
 <h3>个人账号运营 | 音乐娱乐</h3>
 <p><strong>内容生态 · 用户观察 · 小红书</strong></p>
 <p><strong>11.3 万</strong> 累计获赞与收藏 ｜ <strong>904</strong> 粉丝（截图时点）</p>
