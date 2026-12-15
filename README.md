@@ -37,7 +37,24 @@
 </tr>
 </table>
 
-## 02 / 延伸项目与实践
+## 02 / 数据分析展示
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/lanwenxuan4528/short-video-engagement-analysis/blob/main/reports/charts/quadrants.png"><img src="https://raw.githubusercontent.com/lanwenxuan4528/short-video-engagement-analysis/main/reports/charts/quadrants.png" alt="视频平均观看时长与主动互动率四象限图" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+<h3>短视频用户观看与互动行为分析</h3>
+<p><strong>用户行为分析 · MySQL 8.0 · Python</strong></p>
+<p>基于快手 KuaiRand-Pure 的 118.6 万条随机曝光，分析观看时长与点赞、评论、关注及转发的关系。</p>
+<p>在至少有 100 次合格曝光的视频中，发现 1,710 个高观看低互动视频和 1,727 个低观看高互动视频。</p>
+<p><a href="https://github.com/lanwenxuan4528/short-video-engagement-analysis/blob/main/reports/analysis_report.md"><strong>分析报告</strong></a> · <a href="https://github.com/lanwenxuan4528/short-video-engagement-analysis/tree/main/sql">SQL 查询</a> · <a href="https://github.com/lanwenxuan4528/short-video-engagement-analysis">完整项目资料 →</a></p>
+</td>
+</tr>
+</table>
+
+## 03 / 延伸项目与实践
 
 <table>
 <tr>
@@ -60,7 +77,7 @@
 </tr>
 </table>
 
-## 03 / 能力概览
+## 04 / 能力概览
 
 | 产品设计 | AI 应用 | 数据与用户理解 |
 | :--- | :--- | :--- |
