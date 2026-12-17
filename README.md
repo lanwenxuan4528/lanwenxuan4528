@@ -58,7 +58,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 <a href="https://lanwenxuan4528.github.io/lightcolor/"><img src="https://raw.githubusercontent.com/lanwenxuan4528/lightcolor/main/docs/lightcolor-showcase.webp" alt="LightColor 音乐分段与舞台灯光预测界面" width="100%"></a>
 <h3>LightColor | 智能舞台灯光编排</h3>
 <p><strong>ToB 工具 · AI 视听 · 课程项目</strong></p>
@@ -66,18 +66,26 @@
 <p><a href="https://lanwenxuan4528.github.io/lightcolor/"><strong>在线示例演示</strong></a> · <a href="https://github.com/lanwenxuan4528/lightcolor/blob/main/docs/lightcolor-product-case.pdf">产品案例 PDF</a> · <a href="https://github.com/lanwenxuan4528/LightColor/releases/tag/v1.0.0">Windows 离线版</a></p>
 <p><a href="https://github.com/lanwenxuan4528/lightcolor">完整项目资料 →</a></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/lanwenxuan4528/Personal-account-display"><img src="https://raw.githubusercontent.com/lanwenxuan4528/Personal-account-display/main/images/account-profile.png" alt="小红书账号主页与运营数据截图" width="100%"></a>
-<h3>个人账号运营 | 音乐娱乐</h3>
-<p><strong>内容生态 · 用户观察 · 小红书</strong></p>
+</tr>
+</table>
+
+## 04 / 内容运营实践
+
+<table>
+<tr>
+<td width="100%" valign="top">
+<a href="https://lanwenxuan4528.github.io/Personal-account-display/"><img src="https://raw.githubusercontent.com/lanwenxuan4528/Personal-account-display/main/images/portfolio-cover-small.jpg" alt="音乐娱乐内容运营作品集封面" width="82%"></a>
+<h3>个人账号运营 | 音乐娱乐内容</h3>
+<p><strong>内容生态 · 用户观察 · 小红书 / 抖音 / B站</strong></p>
 <p><strong>11.3 万</strong> 累计获赞与收藏 ｜ <strong>904</strong> 粉丝（截图时点）</p>
-<p>围绕音乐娱乐兴趣内容进行选题、素材整理、剪辑发布与互动数据观察。</p>
-<p><a href="https://github.com/lanwenxuan4528/Personal-account-display"><strong>运营数据与代表作品 →</strong></a> · <a href="https://xhslink.com/o/2IeSV4xaY8S">账号主页</a></p>
+<p>长期围绕音乐、艺人及演出现场进行内容创作，覆盖演唱会记录、艺人相关视频、影视剧二创与娱乐内容；独立完成选题、素材整理、剪辑发布，并结合互动数据观察用户兴趣。</p>
+<p><a href="https://lanwenxuan4528.github.io/Personal-account-display/"><strong>点击封面或查看完整运营作品集 PDF →</strong></a></p>
+<p><a href="https://github.com/lanwenxuan4528/Personal-account-display">账号数据与代表作品</a> · <a href="https://xhslink.com/o/2IeSV4xaY8S">小红书账号主页</a></p>
 </td>
 </tr>
 </table>
 
-## 04 / 能力概览
+## 05 / 能力概览
 
 | 产品设计 | AI 应用 | 数据与用户理解 |
 | :--- | :--- | :--- |
