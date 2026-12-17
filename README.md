@@ -54,22 +54,7 @@
 </tr>
 </table>
 
-## 03 / 延伸项目与实践
-
-<table>
-<tr>
-<td width="100%" valign="top">
-<a href="https://lanwenxuan4528.github.io/lightcolor/"><img src="https://raw.githubusercontent.com/lanwenxuan4528/lightcolor/main/docs/lightcolor-showcase.webp" alt="LightColor 音乐分段与舞台灯光预测界面" width="100%"></a>
-<h3>LightColor | 智能舞台灯光编排</h3>
-<p><strong>ToB 工具 · AI 视听 · 课程项目</strong></p>
-<p>面向舞台灯光编排场景，基于音乐结构、情绪和鼓点生成灯光草案，支持舞台预览、颜色参数微调、音乐时间轴查看与灯光时间表导出。</p>
-<p><a href="https://lanwenxuan4528.github.io/lightcolor/"><strong>在线示例演示</strong></a> · <a href="https://github.com/lanwenxuan4528/lightcolor/blob/main/docs/lightcolor-product-case.pdf">产品案例 PDF</a> · <a href="https://github.com/lanwenxuan4528/LightColor/releases/tag/v1.0.0">Windows 离线版</a></p>
-<p><a href="https://github.com/lanwenxuan4528/lightcolor">完整项目资料 →</a></p>
-</td>
-</tr>
-</table>
-
-## 04 / 内容运营实践
+## 03 / 内容运营实践
 
 <table>
 <tr>
@@ -81,6 +66,21 @@
 <p>长期围绕音乐、艺人及演出现场进行内容创作，覆盖演唱会记录、艺人相关视频、影视剧二创与娱乐内容；独立完成选题、素材整理、剪辑发布，并结合互动数据观察用户兴趣。</p>
 <p><a href="https://lanwenxuan4528.github.io/Personal-account-display/"><strong>点击封面或查看完整运营作品集 PDF →</strong></a></p>
 <p><a href="https://github.com/lanwenxuan4528/Personal-account-display">账号数据与代表作品</a> · <a href="https://xhslink.com/o/2IeSV4xaY8S">小红书账号主页</a></p>
+</td>
+</tr>
+</table>
+
+## 04 / 延伸项目与实践
+
+<table>
+<tr>
+<td width="100%" valign="top">
+<a href="https://lanwenxuan4528.github.io/lightcolor/"><img src="https://raw.githubusercontent.com/lanwenxuan4528/lightcolor/main/docs/lightcolor-showcase.webp" alt="LightColor 音乐分段与舞台灯光预测界面" width="100%"></a>
+<h3>LightColor | 智能舞台灯光编排</h3>
+<p><strong>ToB 工具 · AI 视听 · 课程项目</strong></p>
+<p>面向舞台灯光编排场景，基于音乐结构、情绪和鼓点生成灯光草案，支持舞台预览、颜色参数微调、音乐时间轴查看与灯光时间表导出。</p>
+<p><a href="https://lanwenxuan4528.github.io/lightcolor/"><strong>在线示例演示</strong></a> · <a href="https://github.com/lanwenxuan4528/lightcolor/blob/main/docs/lightcolor-product-case.pdf">产品案例 PDF</a> · <a href="https://github.com/lanwenxuan4528/LightColor/releases/tag/v1.0.0">Windows 离线版</a></p>
+<p><a href="https://github.com/lanwenxuan4528/lightcolor">完整项目资料 →</a></p>
 </td>
 </tr>
 </table>
